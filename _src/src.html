@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow" data-podglad>
+<title>Testy ciążowe, plastry i artykuły medyczne od importera - Testeo</title>
+<meta name="description" content="Testeo: testy ciążowe i owulacyjne, test Combo 5 w 1, plastry, termometry, chusteczki dla dzieci, artykuły stomatologiczne i taśmy do kinezjotapingu. Bezpośredni importer, wysyłka z własnego magazynu.">
+<meta name="theme-color" content="#074DA2">
+<link rel="preload" href="fonts/archivo-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-rdzen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" media="(max-width:860px)" href="img/hero-m-960.webp" imagesrcset="img/hero-m-640.webp 640w, img/hero-m-960.webp 960w" imagesizes="100vw" fetchpriority="high">
+<link rel="preload" as="image" media="(min-width:861px)" href="img/hero-1796.webp" fetchpriority="high">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Archivo;font-weight:400 800;font-display:swap;src:url(fonts/archivo-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026,U+20AC}
+@font-face{font-family:Archivo;font-weight:400 800;font-display:swap;src:url(fonts/archivo-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+@font-face{font-family:Inter;font-weight:400 700;font-display:swap;src:url(fonts/inter-rdzen.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0-00FF,U+2013-2026,U+20AC}
+@font-face{font-family:Inter;font-weight:400 700;font-display:swap;src:url(fonts/inter-pl.woff2) format("woff2");unicode-range:U+0104-0107,U+0118-0119,U+0141-0144,U+015A-015B,U+0179-017C}
+:root{--blekit:#00AEEF;--granat:#074DA2;--granat-d:#053C80;--ink:#0B2545;--tekst:#3A4A5E;--szary:#F1F5F9;--linia:#D5E0EC;--max:1240px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tekst);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;color:var(--ink);line-height:1.15;margin:0;font-weight:800;letter-spacing:-.01em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;font:700 16px/1 Inter,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s;border-radius:4px}
+.btn-jasny{background:#fff;color:var(--granat)}
+.btn-jasny:hover{background:var(--blekit);color:#fff}
+.btn-kontur{border-color:rgba(255,255,255,.7);color:#fff}
+.btn-kontur:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.btn-granat{background:var(--granat);color:#fff}
+.btn-granat:hover{background:var(--granat-d)}
+.btn .plus{width:14px;height:14px;flex:none}
+
+/* naglowek */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--linia)}
+.top .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.logo svg{width:52px;height:50px}
+.logo span{font:800 15px/1.15 Archivo,sans-serif;color:var(--granat)}
+.logo small{display:block;font:500 12px/1.3 Inter,sans-serif;color:var(--tekst)}
+.menu{display:flex;gap:26px;margin-left:auto}
+.menu a{text-decoration:none;font-weight:600;font-size:15px;color:var(--ink);padding:6px 0;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--blekit)}
+.menu a.akt{border-color:var(--granat)}
+.tel{display:flex;align-items:center;gap:8px;font:700 16px/1 Inter,sans-serif;color:var(--granat);text-decoration:none;white-space:nowrap}
+.tel svg{width:18px;height:18px}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border:1px solid var(--linia);background:#fff;border-radius:4px;cursor:pointer;position:relative}
+.burger i,.burger i:before,.burger i:after{position:absolute;left:12px;width:20px;height:2px;background:var(--ink);content:"";transition:transform .2s}
+.burger i{top:21px}.burger i:before{left:0;top:-6px}.burger i:after{left:0;top:6px}
+.burger[aria-expanded=true] i{background:transparent}
+.burger[aria-expanded=true] i:before{transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded=true] i:after{transform:translateY(-6px) rotate(-45deg)}
+
+/* pierwszy ekran */
+.hero{display:grid;grid-template-columns:50% 1fr;min-height:min(calc(100svh - 72px),780px);background:var(--granat);position:relative;overflow:hidden}
+.hero-panel{position:relative;display:flex;flex-direction:column;justify-content:center;padding:56px 56px 56px 40px;color:#E6F1FB;overflow:hidden}
+.hero-panel>*{position:relative;z-index:1}
+@media (min-width:1300px){.hero{grid-template-columns:calc((100vw - var(--max))/2 + 640px) 1fr}.hero-panel{padding-left:calc((100vw - var(--max))/2 + 24px);padding-right:72px}}
+.hero-panel .hero-krzyz{position:absolute;z-index:0;right:-170px;bottom:-190px;width:560px;height:560px;color:var(--blekit);opacity:.22;pointer-events:none}
+.hero h1{color:#fff;font-size:clamp(32px,2.9vw,50px);max-width:14em}
+.hero p{font-size:clamp(16px,1.2vw,19px);margin:22px 0 0;max-width:34em;color:#D9E9F8}
+.hero .przyciski{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero .info{margin-top:26px;font-size:15px;color:#BBD6F0}
+.hero .info a{color:#fff;font-weight:700;text-decoration:none;white-space:nowrap}
+.hero-foto{position:relative;min-height:100%}
+.hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+
+/* kategorie */
+.sekcja{padding:88px 0}
+.szara{background:var(--szary)}
+.wstep{display:grid;grid-template-columns:1fr 1fr;gap:24px 56px;align-items:end;margin-bottom:48px}
+.wstep h2{font-size:clamp(28px,3vw,42px)}
+.wstep p{margin:0;font-size:17px}
+.skoki{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 56px;padding:0;list-style:none}
+.skoki a{display:block;padding:10px 16px;background:#fff;border:1px solid var(--linia);text-decoration:none;font-weight:600;font-size:15px;color:var(--granat);border-radius:4px}
+.skoki a:hover{border-color:var(--granat)}
+.kat{margin-top:64px;scroll-margin-top:96px}
+.kat:first-of-type{margin-top:0}
+.kat-tytul{display:flex;align-items:center;gap:0;margin-bottom:10px}
+.kat-tytul h3{flex:none;font-size:clamp(20px,1.8vw,26px);color:var(--granat);padding:8px 18px 8px 14px;border:2px solid var(--granat);background:#fff;display:flex;align-items:center;gap:10px}
+.kat-tytul h3 svg{width:18px;height:18px;color:var(--blekit);flex:none}
+.kat-tytul:after{content:"";flex:1;height:2px;background:var(--granat)}
+.kat-opis{margin:0 0 22px;max-width:46em}
+.tor-wrap{position:relative}
+.tor{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 3*20px)/4);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 0 8px;cursor:grab}
+.tor::-webkit-scrollbar{display:none}
+.tor.ciag{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.prod{scroll-snap-align:start;background:#fff;border:1px solid var(--linia);margin:0;position:relative;display:flex;flex-direction:column;border-radius:4px}
+.prod .foto{aspect-ratio:4/3;padding:14px;display:flex;align-items:center;justify-content:center}
+.prod img{width:100%;height:100%;object-fit:contain;pointer-events:none}
+.prod figcaption{padding:16px 18px 20px;border-top:1px solid var(--szary);flex:1}
+.prod b{display:block;font:700 17px/1.3 Archivo,sans-serif;color:var(--ink)}
+.prod span{display:block;margin-top:6px;font-size:14.5px;line-height:1.5}
+.prod .nowosc{position:absolute;top:0;left:0;background:var(--blekit);color:#fff;font:700 12.5px/1 Inter,sans-serif;padding:7px 10px 6px;border-radius:4px 0 4px 0}
+.strzalki{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}
+.strzalki button{width:44px;height:44px;border:1px solid var(--linia);background:#fff;color:var(--granat);border-radius:4px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.strzalki button:hover{border-color:var(--granat)}
+.strzalki svg{width:18px;height:18px}
+.strzalki.ukryj{visibility:hidden}
+
+/* granatowa sekcja */
+.granat{background:var(--granat);color:#D9E9F8;position:relative;overflow:hidden}
+.granat h2{color:#fff;font-size:clamp(28px,3vw,42px);max-width:16em}
+.granat .lead{font-size:18px;max-width:40em;margin:20px 0 0}
+.atuty{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px;padding-top:40px;border-top:1px solid rgba(255,255,255,.25)}
+.atut svg{width:36px;height:36px;color:var(--blekit)}
+.atut h3{color:#fff;font-size:21px;margin:16px 0 10px}
+.atut p{margin:0}
+.granat-krzyz{position:absolute;right:-120px;top:-120px;width:420px;height:420px;color:#fff;opacity:.07}
+
+/* wysylka */
+.wysylka{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.wysylka h2{font-size:clamp(26px,2.6vw,36px)}
+.wysylka p{font-size:17px;margin:18px 0 0}
+.allegro{background:var(--szary);border-left:4px solid var(--blekit);padding:32px}
+.allegro h3{font-size:22px;color:var(--granat)}
+.allegro p{margin:10px 0 22px;font-size:16px}
+
+/* kontakt */
+.kontakt{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
+.kontakt h2{font-size:clamp(28px,3vw,40px)}
+.dane{margin:26px 0 0;font-style:normal;font-size:17px;line-height:1.8}
+.dane a{color:var(--granat);font-weight:700;text-decoration:none}
+.dane .duzy{font:800 26px/1.3 Archivo,sans-serif;color:var(--granat);display:inline-block;margin-bottom:6px}
+form{background:#fff;border:1px solid var(--linia);padding:32px;border-radius:4px}
+form label{display:block;font-weight:600;font-size:14.5px;color:var(--ink);margin-bottom:16px}
+form input,form textarea,form select{display:block;width:100%;margin-top:6px;padding:13px 14px;font:16px Inter,sans-serif;border:1px solid #B9C8D8;border-radius:4px;background:#fff;color:var(--ink)}
+form input:focus,form textarea:focus,form select:focus{outline:2px solid var(--blekit);border-color:var(--blekit)}
+form .rzad{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+form .zgoda{display:flex;gap:10px;font-weight:400;font-size:13.5px;line-height:1.5;color:var(--tekst)}
+form .zgoda input{width:20px;height:20px;margin:2px 0 0;flex:none}
+.komunikat{display:none;margin-top:16px;padding:12px 14px;background:#E3F5FD;color:var(--granat);font-weight:600;border-radius:4px}
+.uwaga{font-size:13px;margin:12px 0 0;color:#5B6B7E}
+
+/* stopka */
+.stopka{background:var(--ink);color:#AFC0D4;padding:56px 0 28px;font-size:15px}
+.stopka .wrap>div:first-child{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+.stopka .logo svg{color:#fff}
+.stopka .logo span{color:#fff}
+.stopka h4{margin:0 0 10px;font:700 15px Archivo,sans-serif;color:#fff}
+.stopka ul{list-style:none;margin:0;padding:0;line-height:1.45}
+.stopka li{margin:0 0 9px}
+.stopka a{text-decoration:none}
+.stopka a:hover{color:#fff}
+.dol{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;margin-top:40px;padding-top:22px;border-top:1px solid rgba(255,255,255,.14);font-size:14px}
+/* BADGESTYLE */
+
+@media (max-width:1100px){
+ .menu{gap:18px}.top .tel span{display:none}
+ .tor{grid-auto-columns:calc((100% - 2*20px)/3)}
+}
+@media (max-width:860px){
+ .top .wrap{height:62px;gap:12px}
+ .logo svg{width:44px;height:42px}
+ .logo small{display:none}
+ .logo span{font-size:14px}
+ .burger{display:block;margin-left:0}
+ .tel{margin-left:auto}
+ .top .tel span{display:inline}
+ .menu{display:none;position:absolute;left:0;right:0;top:62px;background:#fff;flex-direction:column;gap:0;padding:8px 24px 18px;border-bottom:1px solid var(--linia);box-shadow:0 12px 24px rgba(11,37,69,.08)}
+ .menu.otwarte{display:flex}
+ .menu a{padding:14px 0;border-bottom:1px solid var(--szary);font-size:17px}
+ .hero{grid-template-columns:1fr;min-height:0}
+ .hero-foto{order:-1;aspect-ratio:3/1.25;min-height:0}
+ .hero-panel{padding:26px 20px 30px}
+ .hero h1{font-size:clamp(26px,7.4vw,38px)}
+ .hero p{margin-top:14px;font-size:16px;line-height:1.55}
+ .hero .przyciski{margin-top:22px;gap:10px}
+ .hero .przyciski .btn{flex:1 1 auto;padding:0 16px;white-space:nowrap;font-size:15.5px}
+ .hero .info{display:none}
+ .hero-panel .hero-krzyz{width:300px;height:300px;right:-120px;bottom:-130px;opacity:.18}
+ .sekcja{padding:60px 0}
+ .wrap{padding:0 20px}
+ .wstep,.wysylka,.kontakt{grid-template-columns:1fr;gap:20px 0}
+ .wstep{margin-bottom:28px}
+ .skoki{margin-bottom:36px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-20px;padding-right:20px}
+ .skoki::-webkit-scrollbar{display:none}
+ .skoki a{white-space:nowrap}
+ .kat{margin-top:48px}
+ .tor{grid-auto-columns:76%;gap:14px;margin-right:-20px;padding-right:20px;scroll-padding-left:0}
+ .strzalki{display:none}
+ .atuty{grid-template-columns:1fr;gap:28px;margin-top:36px;padding-top:28px}
+ .allegro{padding:24px}
+ form{padding:22px}
+ form .rzad{grid-template-columns:1fr;gap:0}
+ .stopka .wrap>div:first-child{grid-template-columns:1fr 1fr}
+ .stopka .wrap>div:first-child>div:first-child{grid-column:1/-1}
+}
+@media (max-width:520px){
+ .logo span{display:none}
+}
+@media (max-width:420px){
+ .top .tel span{display:none}
+ .tel{width:46px;height:46px;justify-content:center;border:1px solid var(--linia);border-radius:4px}
+ .kat-tytul h3{font-size:19px;padding:7px 12px 7px 10px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="logo" viewBox="0 0 86.5 83.5"><g fill="currentColor"><!--LOGO--></g></symbol>
+ <symbol id="krzyz" viewBox="0 0 100 100"><path d="M35 6h30a3 3 0 0 1 3 3v23a3 3 0 0 0 3 3h20a3 3 0 0 1 3 3v24a3 3 0 0 1-3 3H71a3 3 0 0 0-3 3v23a3 3 0 0 1-3 3H35a3 3 0 0 1-3-3V68a3 3 0 0 0-3-3H9a3 3 0 0 1-3-3V38a3 3 0 0 1 3-3h20a3 3 0 0 0 3-3V9a3 3 0 0 1 3-3z" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round"/></symbol>
+ <symbol id="krzyz-cienki" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M38 14h24a2 2 0 0 1 2 2v20a2 2 0 0 0 2 2h18a2 2 0 0 1 2 2v20a2 2 0 0 1-2 2H66a2 2 0 0 0-2 2v20a2 2 0 0 1-2 2H38a2 2 0 0 1-2-2V64a2 2 0 0 0-2-2H16a2 2 0 0 1-2-2V40a2 2 0 0 1 2-2h18a2 2 0 0 0 2-2V16a2 2 0 0 1 2-2z" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<header class="top">
+ <div class="wrap">
+  <a class="logo" href="#" aria-label="Testeo - strona główna"><svg style="color:#00AEEF"><use href="#logo"/></svg><span>Testy i artykuły medyczne<small>Bezpośredni importer</small></span></a>
+  <nav class="menu" id="menu" aria-label="Menu główne">
+   <a href="#produkty" class="akt">Produkty</a>
+   <a href="#o-firmie">O firmie</a>
+   <a href="#wysylka">Wysyłka i Allegro</a>
+   <a href="#kontakt">Kontakt</a>
+  </nav>
+  <a class="tel" href="tel:+48537561589" aria-label="Zadzwoń: 537 561 589"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><span>537 561 589</span></a>
+  <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i></button>
+ </div>
+</header>
+
+<main>
+<section class="hero">
+ <div class="hero-panel">
+  <h1>Testy ciążowe, plastry i artykuły medyczne prosto od importera</h1>
+  <p>Do testów Testeo dołączyły plastry, termometry, chusteczki dla dzieci, artykuły stomatologiczne, taśmy i bandaże. Sprowadzamy je sami, bez pośredników, i wysyłamy z własnego magazynu.</p>
+  <div class="przyciski">
+   <a class="btn btn-jasny" href="#produkty">Zobacz produkty</a>
+   <a class="btn btn-kontur" href="https://allegro.pl/uzytkownik/testeo-com-pl" rel="noopener">Sklep na Allegro</a>
+  </div>
+  <p class="info">Pytania o produkty: <a href="tel:+48537561589">537 561 589</a></p>
+  <svg class="hero-krzyz" aria-hidden="true"><use href="#krzyz-cienki"/></svg>
+ </div>
+ <div class="hero-foto">
+  <picture>
+   <source media="(max-width:860px)" srcset="img/hero-m-640.webp 640w, img/hero-m-960.webp 960w" sizes="100vw">
+   <img src="img/hero-1796.webp" width="1796" height="800" alt="Zespół w białych fartuchach, zdjęcie z ulotki Testeo" fetchpriority="high">
+  </picture>
+ </div>
+</section>
+
+<section class="sekcja szara" id="produkty">
+ <div class="wrap">
+  <div class="wstep">
+   <h2>Wszystko do domowej apteczki od jednego importera</h2>
+   <p>Do sprawdzonych testów Testeo dołączyły nowe produkty pod tym samym znakiem. Każda grupa ma niżej swoje miejsce, a w docelowej stronie każdy produkt dostanie osobną kartę z opisem, zdjęciami i linkiem do aukcji.</p>
+  </div>
+  <ul class="skoki"><!--SKOKI--></ul>
+  <!--KATEGORIE-->
+ </div>
+</section>
+
+<section class="sekcja granat" id="o-firmie">
+ <svg class="granat-krzyz" aria-hidden="true"><use href="#krzyz"/></svg>
+ <div class="wrap">
+  <h2>Importer, nie pośrednik</h2>
+  <p class="lead">Zajmujemy się importem i dystrybucją produktów medycznych do samokontroli. Dzięki temu, że kupujemy bezpośrednio u producentów, możemy oferować niską cenę i dbać o to, by produkty były w pełni wiarygodne i dokładne.</p>
+  <div class="atuty">
+   <div class="atut"><svg aria-hidden="true"><use href="#krzyz"/></svg><h3>Własny magazyn</h3><p>Produkty leżą u nas, nie u hurtownika. Mamy pełną kontrolę nad towarem i możemy szybko reagować na zamówienia.</p></div>
+   <div class="atut"><svg aria-hidden="true"><use href="#krzyz"/></svg><h3>Certyfikaty i przepisy</h3><p>Nasze testy przebadał TÜV SÜD Product Service GmbH. Działamy zgodnie z wymogami polskiego Prawa farmaceutycznego, a produkty można sprzedawać w całej Unii Europejskiej.</p></div>
+   <div class="atut"><svg aria-hidden="true"><use href="#krzyz"/></svg><h3>Jeden znak na wszystkim</h3><p>Na teście, plastrze i szczoteczce jest to samo logo z krzyżem. Kto raz zaufał testom Testeo, rozpozna resztę asortymentu na półce i na Allegro.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="sekcja" id="wysylka">
+ <div class="wrap wysylka">
+  <div>
+   <h2>Zamówienie wychodzi od nas zwykle tego samego lub następnego dnia</h2>
+   <p>Każde zamówienie traktujemy priorytetowo. Najczęściej wysyłamy je tego samego lub następnego dnia roboczego po otrzymaniu wpłaty. Dalej czas doręczenia zależy już od wybranej przez Państwa formy dostawy.</p>
+  </div>
+  <div class="allegro">
+   <h3>Kupuj na Allegro</h3>
+   <p>Produkty Testeo kupią Państwo w naszym sklepie na Allegro, z płatnością i dostawą, które dobrze Państwo znają.</p>
+   <a class="btn btn-granat" href="https://allegro.pl/uzytkownik/testeo-com-pl" rel="noopener"><svg class="plus" viewBox="0 0 100 100" aria-hidden="true"><use href="#krzyz"/></svg>Przejdź do sklepu</a>
+  </div>
+ </div>
+</section>
+
+<section class="sekcja szara" id="kontakt">
+ <div class="wrap kontakt">
+  <div>
+   <h2>Kontakt</h2>
+   <address class="dane">
+    <a class="duzy" href="tel:+48537561589">537 561 589</a><br>
+    <a href="mailto:testeokontakt@gmail.com">testeokontakt@gmail.com</a><br>
+    TESTEO Adrian Kujawski<br>
+    ul. Gościnna 6 T, 42-274 Aleksandria Pierwsza<br>
+    NIP 573-277-05-04
+   </address>
+  </div>
+  <form id="formularz" novalidate>
+   <div class="rzad">
+    <label>Imię i nazwisko<input type="text" name="imie" autocomplete="name"></label>
+    <label>Telefon lub e-mail<input type="text" name="kontakt" autocomplete="email"></label>
+   </div>
+   <label>Temat<select name="temat"><option>Pytanie o produkt</option><option>Zamówienie</option><option>Współpraca</option><option>Inne</option></select></label>
+   <label>Wiadomość<textarea name="wiadomosc" rows="4"></textarea></label>
+   <label class="zgoda"><input type="checkbox" name="zgoda">Wyrażam zgodę na przetwarzanie moich danych w celu odpowiedzi na wiadomość, zgodnie z polityką prywatności.</label>
+   <button class="btn btn-granat" type="submit">Wyślij wiadomość</button>
+   <p class="komunikat">To podgląd strony, formularz nie wysyła jeszcze wiadomości.</p>
+   <p class="uwaga">Formularz pokazowy, w docelowej stronie wiadomości trafią na Państwa skrzynkę.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer class="stopka">
+ <div class="wrap">
+  <div>
+   <div>
+    <a class="logo" href="#"><svg><use href="#logo"/></svg><span>Testeo</span></a>
+    <p style="margin:16px 0 0;max-width:30em">Testy diagnostyczne, plastry, termometry, artykuły stomatologiczne i rehabilitacyjne. Bezpośredni import i wysyłka z własnego magazynu.</p>
+   </div>
+   <div>
+    <h4>Produkty</h4>
+    <ul><!--STOPKA-KAT--></ul>
+   </div>
+   <div>
+    <h4>Firma</h4>
+    <ul>
+     <li><a href="tel:+48537561589">537 561 589</a></li>
+     <li><a href="mailto:testeokontakt@gmail.com">testeokontakt@gmail.com</a></li>
+     <li><a href="https://allegro.pl/uzytkownik/testeo-com-pl" rel="noopener">Allegro</a></li>
+     <li><a href="https://www.instagram.com/testeo.testy/" rel="noopener">Instagram</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="dol">
+   <span>© 2026 TESTEO Adrian Kujawski, Aleksandria Pierwsza</span>
+   <!--BADGE-->
+  </div>
+ </div>
+</footer>
+<script src="app.js" defer></script>
+</body>
+</html>
